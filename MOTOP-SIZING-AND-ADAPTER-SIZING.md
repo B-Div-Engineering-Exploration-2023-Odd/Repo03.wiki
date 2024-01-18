@@ -28,8 +28,17 @@
  ## TOTAL MASS=1.2121+0.007.0.001 KG
  ##           =1.2201 KG
 
-MOTOR SIZING
-![Screenshot (13)](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo03/assets/148059410/b80645e2-75ea-47ac-8575-5aec473943a5)
+## Force=m*g
+        =1.2201*9.81=11.968
+
+##Torque acting=11.968*2cm
+##            =23.936N
+
+##Torque in kg-cm
+##     T=23.936/9.81=2.4399kg-cm
+
+##Tha safety factor=1.5
+##   1.5*2.4399=3.66kg-cm
 
 
 
